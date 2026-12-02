@@ -6,11 +6,11 @@
 <title>Hyosung TNC — Global Certification Dashboard</title>
 <style>
 :root {
-  --p:     #2E008B;
-  --p100:  #EDE5FF;
-  --p200:  #CDB8F5;
-  --p400:  #7B4FD0;
-  --p600:  #2E008B;
+  --p:     #14008C;
+  --p100:  #F0EBFF;
+  --p200:  #AA91FF;
+  --p400:  #875FF0;
+  --p600:  #14008C;
   --p800:  #1A0050;
   --t:     #007B8A;
   --t100:  #E1F5EE;
@@ -33,8 +33,8 @@
   --blu100:#E6F1FB;
   --wh:    #FFFFFF;
   --bg:    #F7F5FC;
-  --bdr:   rgba(46,0,139,.12);
-  --bdr2:  rgba(46,0,139,.22);
+  --bdr:   rgba(20,0,140,.12);
+  --bdr2:  rgba(20,0,140,.22);
   --r:     8px;
   --rl:    12px;
   --rx:    16px;
@@ -94,7 +94,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Apple SD Gothic Ne
 .cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:9px}
 .ccard{background:var(--g100);border:0.5px solid var(--bdr);border-radius:var(--r);padding:13px 12px 11px;cursor:pointer;transition:all .13s;position:relative;overflow:hidden}
 .ccard::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--acc,var(--bdr));border-radius:var(--r) 0 0 var(--r)}
-.ccard:hover{border-color:var(--bdr2);background:var(--wh);transform:translateY(-1px);box-shadow:0 2px 10px rgba(46,0,139,.08)}
+.ccard:hover{border-color:var(--bdr2);background:var(--wh);transform:translateY(-1px);box-shadow:0 2px 10px rgba(20,0,140,.08)}
 .ccard.on{border-color:var(--p600);background:var(--p100)}
 .ccard.on::before{background:var(--p600)}
 .ccard.hidden{display:none}
@@ -175,7 +175,7 @@ tbody td{padding:8px 7px;text-align:center;vertical-align:middle;transition:all 
 tbody td:first-child{text-align:left;padding-left:14px;font-weight:600;color:var(--p800)}
 tbody td:nth-child(2){color:var(--g600);font-size:11px}
 tbody td:nth-child(3){color:var(--g600);font-size:11px}
-tbody td.con{background:rgba(46,0,139,.06)}
+tbody td.con{background:rgba(20,0,140,.06)}
 tbody td.coff{opacity:.2}
 .dy{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;font-size:12px;font-weight:700;color:var(--p600)}
 .dn{color:var(--g400);font-size:12px}
@@ -237,7 +237,7 @@ tbody td.coff{opacity:.2}
       <div class="kpi-icon" style="background:var(--t100)">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--t600)" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
       </div>
-      <div><div class="kpi-num" style="color:var(--t600)">22</div><div class="kpi-lbl" data-ko="인증 보유 사업장" data-en="Certified Sites">인증 보유 사업장</div></div>
+      <div><div class="kpi-num" style="color:var(--t600)">21</div><div class="kpi-lbl" data-ko="인증 보유 사업장" data-en="Certified Sites">인증 보유 사업장</div></div>
     </div>
     <div class="kpi">
       <div class="kpi-icon" style="background:var(--amb100)">
@@ -279,21 +279,21 @@ tbody td.coff{opacity:.2}
           <div class="cbadge" style="background:#C62828">ISO 14001</div>
           <div class="cnm">ISO 14001</div>
           <div class="csc" data-ko="환경경영시스템" data-en="Environmental Mgmt System">환경경영시스템</div>
-          <div class="cst"><span data-ko="사업장" data-en="Sites">사업장</span> <em>13</em></div>
+          <div class="cst"><span data-ko="사업장" data-en="Sites">사업장</span> <em>12</em></div>
         </div>
         <div class="ccard" data-cat="안전" style="--acc:#6A1040" onclick="showDetail(this,'iso45')">
           <span class="cpill csaf" data-ko="안전" data-en="SAFETY">안전</span>
           <div class="cbadge" style="background:#6A1040">ISO 45001</div>
           <div class="cnm">ISO 45001</div>
           <div class="csc" data-ko="안전보건경영시스템" data-en="Occupational H&amp;S Mgmt System">안전보건경영시스템</div>
-          <div class="cst"><span data-ko="사업장" data-en="Sites">사업장</span> <em>9</em></div>
+          <div class="cst"><span data-ko="사업장" data-en="Sites">사업장</span> <em>8</em></div>
         </div>
         <div class="ccard" data-cat="품질" style="--acc:#1565C0" onclick="showDetail(this,'iso9')">
           <span class="cpill cqua" data-ko="품질" data-en="QUALITY">품질</span>
           <div class="cbadge" style="background:#1565C0">ISO 9001</div>
           <div class="cnm">ISO 9001</div>
           <div class="csc" data-ko="품질경영시스템" data-en="Quality Mgmt System">품질경영시스템</div>
-          <div class="cst"><span data-ko="사업장" data-en="Sites">사업장</span> <em>15</em></div>
+          <div class="cst"><span data-ko="사업장" data-en="Sites">사업장</span> <em>14</em></div>
         </div>
         <div class="ccard" data-cat="사회" style="--acc:#00695C" onclick="showDetail(this,'family')">
           <span class="cpill csoc" data-ko="사회" data-en="SOCIAL">사회</span>
@@ -340,14 +340,14 @@ tbody td.coff{opacity:.2}
           <div class="cbadge" style="background:#2E7D32">GRS v4.0</div>
           <div class="cnm">GRS v4.0 / RCS v2.0</div>
           <div class="csc" data-ko="재활용 원료 인증 (GRS·RCS 포함)" data-en="Recycled Standard (GRS &amp; RCS)">재활용 원료 인증 (GRS·RCS 포함)</div>
-          <div class="cst"><span data-ko="사업장" data-en="Sites">사업장</span> <em>11</em></div>
+          <div class="cst"><span data-ko="사업장" data-en="Sites">사업장</span> <em>10</em></div>
         </div>
         <div class="ccard" data-cat="제품" style="--acc:var(--p600)" onclick="showDetail(this,'oeko')">
           <span class="cpill cprd" data-ko="제품" data-en="PRODUCT">제품</span>
           <div class="cbadge" style="background:var(--p600);font-size:8px">OEKO-TEX</div>
           <div class="cnm">OEKO-TEX Std 100</div>
           <div class="csc" data-ko="유해물질 안전 인증" data-en="Harmful Substance Safety">유해물질 안전 인증</div>
-          <div class="cst"><span data-ko="사업장" data-en="Sites">사업장</span> <em>11</em></div>
+          <div class="cst"><span data-ko="사업장" data-en="Sites">사업장</span> <em>10</em></div>
         </div>
         <div class="ccard" data-cat="제품" style="--acc:var(--p600)" onclick="showDetail(this,'sgs')">
           <span class="cpill cprd" data-ko="제품" data-en="PRODUCT">제품</span>
@@ -440,6 +440,17 @@ tbody td.coff{opacity:.2}
    - 맨 위 항목 = 현재 버전 / date = 하단 기준일 (YYYY-MM-DD)
    - ko·en 문구는 각각 작성 (언어 전환 시 해당 언어로 표시) */
 const CHANGELOG = [
+  {ver:'v38', date:'2026-12-02',
+   ko:['ISO 14001·9001 만료일 갱신 — 동나이 (2029-04-30·2029-09-30)',
+       'OEKO-TEX 만료일 갱신 — 동나이 (일반) (2027-11-25)',
+       'GRS/RCS 만료일 갱신 — 본사, 구미공장 (스판덱스), 울산공장, 대구공장, 밀라노법인, 동경법인 (2027-11-29)',
+       'GRS/RCS 병행 인증 표시 수정 — 구미공장 (스판덱스), 울산공장, 대구공장, 밀라노법인, 동경법인 (GRS only → GRS + RCS)',
+       'Hyosung Dong Nai Nylon Company Limited — 동나이 법인 흡수합병으로 목록 제외'],
+   en:['ISO 14001·9001 expiry renewed — Dong Nai (30 Apr 2029 · 30 Sep 2029)',
+       'OEKO-TEX expiry renewed — Dong Nai (Original) (25 Nov 2027)',
+       'GRS/RCS expiry renewed — HQ, Gumi Plant (Spandex), Ulsan Plant, Daegu Plant, Europe, Japan (29 Nov 2027)',
+       'GRS/RCS badge corrected (GRS only → GRS + RCS) — Gumi Plant (Spandex), Ulsan Plant, Daegu Plant, Europe, Japan',
+       'Removed: Hyosung Dong Nai Nylon Company Limited (merged into Hyosung Dong Nai Co., Ltd.)']},
   {ver:'v37', date:'2026-11-10',
    ko:['Higg FEM 항목 신설 — 대구공장·인도스판 (FEM 2025 자가평가 + 검증)',
        '튀르키예스판 RCS 만료일 갱신 (2027-11-01)',
@@ -507,13 +518,13 @@ const CATS = ['환경','안전','품질','공급망','사회','공급망','공�
 // 인증별 최근접 만료일 (카드 D-day 경고용)
 const EXPIRY = {
   grs:      '2026-11-29',
-  iso14:    '2026-11-06',
+  iso14:    '2027-09-18',
   iso45:    '2027-09-18',
   oeko:     '2026-11-15',
   sgs:      '2027-06-15',
   zdhc:     '2026-02-14',
   family:   '2028-11-30',
-  iso9:     '2026-11-06',
+  iso9:     '2027-03-27',
   ecolabel: '2029-01-04',
   ecovadis: '2026-10-31',
   higg:     null   // 인증서에 만료일 없음(연 단위 보고). 기준 날짜를 넣으면 D-day 배지 자동 표시
@@ -522,29 +533,27 @@ const EXPIRY = {
 const DATA = {
   grs:{
     ko:{title:'GRS v4.0 / RCS v2.0',cycle:'매년 갱신',sites:[
-      {name:'본사',expiry:'2026-11-29',cert:'both'},
-      {name:'구미공장 (스판덱스)',expiry:'2026-11-29',cert:'grs'},
-      {name:'울산공장',expiry:'2026-11-29',cert:'grs'},
-      {name:'대구공장',expiry:'2026-11-29',cert:'grs'},
-      {name:'Hyosung Europe S.R.L.',expiry:'2026-11-29',cert:'grs'},
-      {name:'Hyosung Japan Co., Ltd.',expiry:'2026-11-29',cert:'grs'},
+      {name:'본사',expiry:'2027-11-29',cert:'both'},
+      {name:'구미공장 (스판덱스)',expiry:'2027-11-29',cert:'both'},
+      {name:'울산공장',expiry:'2027-11-29',cert:'both'},
+      {name:'대구공장',expiry:'2027-11-29',cert:'both'},
+      {name:'Hyosung Europe S.R.L.',expiry:'2027-11-29',cert:'both'},
+      {name:'Hyosung Japan Co., Ltd.',expiry:'2027-11-29',cert:'both'},
       {name:'Hyosung USA INC.',expiry:'2026-11-29',cert:'grs'},
       {name:'Hyosung Istanbul TEKSTIL LTD.STI',expiry:'2027-11-01',cert:'rcs'},
       {name:'Hyosung Dong Nai Co., Ltd.',expiry:'2027-03-16',cert:'grs'},
-      {name:'Hyosung Dong Nai Nylon Company Limited',expiry:'2026-12-28',cert:'grs'},
       {name:'Hyosung India Private Limited',expiry:'2027-04-03',cert:'rcs'}
     ]},
     en:{title:'GRS v4.0 / RCS v2.0',cycle:'Annual renewal',sites:[
-      {name:'Hyosung TNC - Headquarters',expiry:'2026-11-29',cert:'both'},
-      {name:'Hyosung TNC - Gumi Plant (Spandex)',expiry:'2026-11-29',cert:'grs'},
-      {name:'Hyosung TNC - Ulsan Plant',expiry:'2026-11-29',cert:'grs'},
-      {name:'Hyosung TNC - Daegu Plant',expiry:'2026-11-29',cert:'grs'},
-      {name:'Hyosung Europe S.R.L.',expiry:'2026-11-29',cert:'grs'},
-      {name:'Hyosung Japan Co., Ltd.',expiry:'2026-11-29',cert:'grs'},
+      {name:'Hyosung TNC - Headquarters',expiry:'2027-11-29',cert:'both'},
+      {name:'Hyosung TNC - Gumi Plant (Spandex)',expiry:'2027-11-29',cert:'both'},
+      {name:'Hyosung TNC - Ulsan Plant',expiry:'2027-11-29',cert:'both'},
+      {name:'Hyosung TNC - Daegu Plant',expiry:'2027-11-29',cert:'both'},
+      {name:'Hyosung Europe S.R.L.',expiry:'2027-11-29',cert:'both'},
+      {name:'Hyosung Japan Co., Ltd.',expiry:'2027-11-29',cert:'both'},
       {name:'Hyosung USA INC.',expiry:'2026-11-29',cert:'grs'},
       {name:'Hyosung Istanbul TEKSTIL LTD.STI',expiry:'2027-11-01',cert:'rcs'},
       {name:'Hyosung Dong Nai Co., Ltd.',expiry:'2027-03-16',cert:'grs'},
-      {name:'Hyosung Dong Nai Nylon Company Limited',expiry:'2026-12-28',cert:'grs'},
       {name:'Hyosung India Private Limited',expiry:'2027-04-03',cert:'rcs'}
     ]}
   },
@@ -561,8 +570,7 @@ const DATA = {
       {name:'Hyosung New Material & High Technology (Quzhou) Co., Ltd.',expiry:'2029-05-05'},
       {name:'Hyosung Spandex (Ningxia) Co., Ltd.',expiry:'2028-06-25'},
       {name:'Hyosung Istanbul TEKSTIL LTD.STI',expiry:'2027-09-18'},
-      {name:'Hyosung Dong Nai Co., Ltd.',expiry:'2026-11-06'},
-      {name:'Hyosung Dong Nai Nylon Company Limited',expiry:'2026-11-06'}
+      {name:'Hyosung Dong Nai Co., Ltd.',expiry:'2029-04-30'}
     ]},
     en:{title:'ISO 14001',cycle:'3-year cycle',sites:[
       {name:'Hyosung TNC - Headquarters (Gongdeok)',expiry:'2028-03-08'},
@@ -576,8 +584,7 @@ const DATA = {
       {name:'Hyosung New Material & High Technology (Quzhou) Co., Ltd.',expiry:'2029-05-05'},
       {name:'Hyosung Spandex (Ningxia) Co., Ltd.',expiry:'2028-06-25'},
       {name:'Hyosung Istanbul TEKSTIL LTD.STI',expiry:'2027-09-18'},
-      {name:'Hyosung Dong Nai Co., Ltd.',expiry:'2026-11-06'},
-      {name:'Hyosung Dong Nai Nylon Company Limited',expiry:'2026-11-06'}
+      {name:'Hyosung Dong Nai Co., Ltd.',expiry:'2029-04-30'}
     ]}
   },
   iso45:{
@@ -589,8 +596,7 @@ const DATA = {
       {name:'Hyosung New Material & High Technology (Quzhou) Co., Ltd.',expiry:'2029-05-05'},
       {name:'Hyosung Spandex (Ningxia) Co., Ltd.',expiry:'2028-06-25'},
       {name:'Hyosung Istanbul TEKSTIL LTD.STI',expiry:'2027-09-18'},
-      {name:'Hyosung Dong Nai Co., Ltd.',expiry:'2028-03-06'},
-      {name:'Hyosung Dong Nai Nylon Company Limited',expiry:'2028-03-06'}
+      {name:'Hyosung Dong Nai Co., Ltd.',expiry:'2028-03-06'}
     ]},
     en:{title:'ISO 45001',cycle:'3-year cycle',sites:[
       {name:'Hyosung TNC - Gumi Plant (Spandex)',expiry:'2028-03-17'},
@@ -600,8 +606,7 @@ const DATA = {
       {name:'Hyosung New Material & High Technology (Quzhou) Co., Ltd.',expiry:'2029-05-05'},
       {name:'Hyosung Spandex (Ningxia) Co., Ltd.',expiry:'2028-06-25'},
       {name:'Hyosung Istanbul TEKSTIL LTD.STI',expiry:'2027-09-18'},
-      {name:'Hyosung Dong Nai Co., Ltd.',expiry:'2028-03-06'},
-      {name:'Hyosung Dong Nai Nylon Company Limited',expiry:'2028-03-06'}
+      {name:'Hyosung Dong Nai Co., Ltd.',expiry:'2028-03-06'}
     ]}
   },
   oeko:{
@@ -619,8 +624,7 @@ const DATA = {
       {name:'Hyosung Istanbul TEKSTIL LTD.STI (재생)',expiry:'2027-02-28'},
       {name:'Hyosung Istanbul TEKSTIL LTD.STI (일반)',expiry:'2027-08-31'},
       {name:'Hyosung Dong Nai Co., Ltd. (재생)',expiry:'2026-12-31'},
-      {name:'Hyosung Dong Nai Co., Ltd. (일반)',expiry:'2026-11-25'},
-      {name:'Hyosung Dong Nai Nylon Company Limited (일반)',expiry:'2026-11-16'},
+      {name:'Hyosung Dong Nai Co., Ltd. (일반)',expiry:'2027-11-25'},
       {name:'Hyosung Brasil Indústria e Comércio de Fibras Ltda.',expiry:'2027-01-31'}
     ]},
     en:{title:'OEKO-TEX Standard 100',cycle:'Annual renewal',sites:[
@@ -637,8 +641,7 @@ const DATA = {
       {name:'Hyosung Istanbul TEKSTIL LTD.STI (Recycled)',expiry:'2027-02-28'},
       {name:'Hyosung Istanbul TEKSTIL LTD.STI (Original)',expiry:'2027-08-31'},
       {name:'Hyosung Dong Nai Co., Ltd. (Recycled)',expiry:'2026-12-31'},
-      {name:'Hyosung Dong Nai Co., Ltd. (Original)',expiry:'2026-11-25'},
-      {name:'Hyosung Dong Nai Nylon Company Limited (Original)',expiry:'2026-11-16'},
+      {name:'Hyosung Dong Nai Co., Ltd. (Original)',expiry:'2027-11-25'},
       {name:'Hyosung Brasil Indústria e Comércio de Fibras Ltda.',expiry:'2027-01-31'}
     ]}
   },
@@ -681,8 +684,7 @@ const DATA = {
       {name:'Hyosung Spandex (Zhuhai) Co., Ltd.',expiry:'2027-05-26'},
       {name:'Hyosung Spandex (Ningxia) Co., Ltd.',expiry:'2028-06-25'},
       {name:'Hyosung Istanbul TEKSTIL LTD.STI',expiry:'2028-03-17'},
-      {name:'Hyosung Dong Nai Co., Ltd.',expiry:'2026-11-06'},
-      {name:'Hyosung Dong Nai Nylon Company Limited',expiry:'2026-11-06'}
+      {name:'Hyosung Dong Nai Co., Ltd.',expiry:'2029-09-30'}
     ]},
     en:{title:'ISO 9001',cycle:'3-year cycle',sites:[
       {name:'Hyosung TNC - Headquarters (Gongdeok)',expiry:'2028-03-08'},
@@ -698,8 +700,7 @@ const DATA = {
       {name:'Hyosung Spandex (Zhuhai) Co., Ltd.',expiry:'2027-05-26'},
       {name:'Hyosung Spandex (Ningxia) Co., Ltd.',expiry:'2028-06-25'},
       {name:'Hyosung Istanbul TEKSTIL LTD.STI',expiry:'2028-03-17'},
-      {name:'Hyosung Dong Nai Co., Ltd.',expiry:'2026-11-06'},
-      {name:'Hyosung Dong Nai Nylon Company Limited',expiry:'2026-11-06'}
+      {name:'Hyosung Dong Nai Co., Ltd.',expiry:'2029-09-30'}
     ]}
   },
   ecolabel:{
@@ -755,7 +756,6 @@ const MATRIX = [
 ['Hyosung Spandex (Quzhou) Co., Ltd.',        'Hyosung Spandex (Quzhou) Co., Ltd.',                                  '중국','China',    [0,0,0,0,0,0,0,0,1,0,0], 'plant'],
 ['Hyosung Istanbul TEKSTIL LTD.STI',     'Hyosung Istanbul TEKSTIL LTD.STI',                           '튀르키예','Türkiye',[1,1,1,0,0,0,0,1,1,0,0], 'plant'],
 ['Hyosung Dong Nai Co., Ltd.',           'Hyosung Dong Nai Co., Ltd.',                                 '베트남','Vietnam', [1,1,1,'silver',0,0,0,1,1,0,0], 'plant'],
-['Hyosung Dong Nai Nylon Company Limited',       'Hyosung Dong Nai Nylon Company Limited',                     '베트남','Vietnam', [1,1,1,0,0,0,0,1,1,0,0], 'plant'],
 ['Hyosung Spandex (Zhuhai) Co., Ltd.',         'Hyosung Spandex (Zhuhai) Co., Ltd.',                         '중국','China',    [0,0,1,0,0,0,0,0,1,0,0], 'plant'],
 ['Hyosung Spandex (Ningxia) Co., Ltd.',         'Hyosung Spandex (Ningxia) Co., Ltd.',                        '중국','China',    [1,1,1,0,0,0,0,0,1,0,0], 'plant'],
 ['Hyosung India Private Limited',         'Hyosung India Private Limited',                                    '인도','India',    [1,0,1,0,0,0,1,1,1,0,0], 'plant'],
@@ -924,7 +924,7 @@ function showDetail(card,key){
   const CERT_CFG={
     grs: {ko:'GRS only',en:'GRS only',bg:'#E8F5EE',clr:'#2A7D4F'},
     rcs: {ko:'RCS only',en:'RCS only',bg:'#E3F2FD',clr:'#1565C0'},
-    both:{ko:'GRS + RCS',en:'GRS + RCS',bg:'#EDE5FF',clr:'#2E008B'}
+    both:{ko:'GRS + RCS',en:'GRS + RCS',bg:'#F0EBFF',clr:'#14008C'}
   };
   function certBadge(cert){
     if(!cert) return '';
